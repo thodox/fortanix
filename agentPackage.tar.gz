@@ -1,0 +1,1235 @@
+
+
+
+<!DOCTYPE HTML>
+<html>
+
+
+
+
+
+<head>
+    <title>
+        ePolicy Orchestrator
+    </title>
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="Expires" CONTENT="0" />
+    <meta http-equiv="Cache-Control" CONTENT="no-cache,no-store" />
+    <meta http-equiv="Pragma" CONTENT="no-cache" />
+
+	
+	<link rel="shortcut icon" href="/EPOCore/images/favicon.ico" type="image/x-icon" />
+	
+
+    <style type="text/css">
+        *:not(.openSans) { font-family: OpenSans-Regular, Verdana, sans-serif; }
+    </style>
+    <!-- styles for muse components, placed before core.css to prevent overriding of core classes -->
+    
+
+
+
+    
+    
+        
+        
+            
+                
+                
+                
+                
+                    <link rel="stylesheet" type="text/css" href="/core/muse-422bb252fc30bfd7f5e9.css"/>
+                    
+                
+            
+        
+    
+
+    
+
+
+
+    
+    
+        
+        
+            
+                
+                
+                
+                
+                    <link rel="stylesheet" type="text/css" href="/core/core.css"/>
+                    
+                
+            
+        
+    
+
+    
+
+
+
+    
+    
+        
+        
+            
+                
+                
+                
+                
+                    <link rel="stylesheet" type="text/css" href="/core/core-lsg.css"/>
+                    
+                
+            
+        
+    
+
+    
+
+
+
+    
+    
+        
+        
+            
+                
+                
+                
+                
+                    <link rel="stylesheet" type="text/css" href="/core/yui-orion/container/assets/container.css"/>
+                    
+                
+            
+        
+    
+
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/jquery/jquery-3.5.1.min.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/jquery/jquery.color.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/yui/yahoo/yahoo-min.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/yui/event/event-min.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/yui/yahoo-dom-event/yahoo-dom-event.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/yui/connection/connection-min.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/yui/animation/animation.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/yui/container/container.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/yui/event-mouseenter/event-mouseenter.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/corebundle.js"></script>
+                
+            
+        
+    
+
+
+	<script>
+		// Alias for jQuery, since the $ function is already in use.
+		var $j = jQuery;
+	</script>
+
+    
+    
+
+    <script type="text/javascript">
+        OrionCoreBundle["changesNotSaved"] = 
+            'Changes are not saved if you continue.';
+        OrionCoreBundle["changesNotSaved_OkCancel"] =
+            'Changes are not saved if you continue. Click \u0022OK\u0022 to continue. Click \u0022Cancel\u0022 to stay.';
+	OrionCoreBundle["browser.warn.title"] =
+            'Warning';
+    </script>
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/log.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/mfsdom.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/core.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/logoutTimer.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/validation.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/formlib.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/mfsmsg.js"></script>
+                
+            
+        
+    
+
+
+    <script>
+        if(self === top){
+             
+            
+        }
+
+        OrionCore.pendoEnabled = false;
+        OrionCore.tenantGuid = "";
+        OrionCore.userMail = "";
+        OrionCore.userName = "";
+        OrionCore.loggedinLocale = "";
+        OrionCore.themeEnabled = false;
+    </script>
+
+
+    <script src="/core/toastMessages/toastMessage.js"></script>
+    
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/help/orionhelp.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/ui/js/mvisionHelp.js"></script>
+                
+            
+        
+    
+
+    
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/ui/container/hook.js"></script>
+                
+            
+        
+    
+
+    
+    <script type="text/javascript">
+        function onPageLoad()
+        {
+            OrionLogoutTimer.stop();
+        }
+    </script>
+
+    <style type="text/css">
+        .agentPackageDownloadPage {
+            height: 100%;
+            overflow: auto;
+            position: relative; /* BZ 630424: IE7 Bug requires relative position for scrolling containers of InfoBoxes to fix. */
+            overflow-x: hidden; /* BZ 630424: IE7 doesn't recalculate .orionLoginContainer width, so it would add a horizontal scrollbar; this removes it. */
+        }
+
+        .agentPackageDownloadPageContainer
+        {
+            margin-top: 180px;
+            width: 100%;
+        }
+
+        .agentPackageDownloadPageBox {
+            font-style: normal;
+            font-size: 12px;
+            background-color: white;
+            padding: 0px;
+            margin: 0px;
+            border: 1px solid #B5B5B5;
+        }
+    </style>
+
+    <style id="antiClickjack">body{display:none !important;}</style>
+
+    <script type="text/javascript">
+        if (self === top) {
+            var antiClickjack = $("antiClickjack");
+            antiClickjack.parentNode.removeChild(antiClickjack);
+        } else {
+            top.location = self.location;
+        }
+    </script>
+
+
+</head>
+
+
+
+
+
+
+
+    
+
+
+    
+
+
+    
+
+
+
+
+
+
+
+<!-- logout timer delay is 1750000 -->
+
+<!-- BZ 1135973 Displaying spinner while loading page
+This onpageshow is set if onpageshow is present corebody jsp tag-->
+<body onload="if(self===top){OrionLogoutTimer.start(1750000);} orionPageLoad();"
+      onresize="updateContentDimensions(); "
+      onunload="orionPageUnload(); "
+      
+
+      id="orion.core.body.tag">
+
+
+<script type="text/javascript">
+    try
+    {
+        if (top == self || top.location.protocol == self.location.protocol && top.location.host == self.location.host)
+            $j("body" ).css('display', 'block');
+    }
+    catch (ex)
+    {
+        // browsers may throw an exception above when trying to check the host/protocol in another frame if that frame is on another domain, so if
+        // this happens, leave the page as is (body style display: none)
+    }
+</script>
+
+
+
+    <!-- not using default form -->
+    
+    
+
+
+    
+
+    <!-- MFS Toast Message div -->
+    <div id="mfs-toast">
+        <div class="lsg-toast-notification" id="lsg-toast-container-notification">
+            <img src="/core/warning-icon.svg" class="lsg-icon-component warning-icon" />
+            <span id="lsg-toast-message-notification-container">&nbsp;</span>
+            <span onclick="MFSToastMessage.toggleToastContainer()">
+                <svg class="lsg-icon-component cross"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/core/lsg-sprites.svg#cancel"></use>
+                </svg>
+            </span>
+        </div>
+
+        <div class="lsg-toast-critical" id="lsg-toast-container-critical">
+            <img src="/core/critical-icon.svg" class="lsg-icon-component critical-icon" />
+            <span id="lsg-toast-message-critical-container">&nbsp;</span>
+            <span onclick="MFSToastMessage.toggleToastContainer()">
+                <svg class="lsg-icon-component cross"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/core/lsg-sprites.svg#cancel"></use>
+                </svg>
+            </span>
+        </div>
+
+        <div class="lsg-toast-success" id="lsg-toast-container-success">
+            <img src="/core/success-icon.svg" class="lsg-icon-component success-icon" />
+            <span id="lsg-toast-message-success-container">&nbsp;</span>
+            <span onclick="MFSToastMessage.toggleToastContainer()">
+                <svg class="lsg-icon-component cross"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/core/lsg-sprites.svg#cancel"></use>
+                </svg>
+            </span>
+        </div>
+
+        <div class="lsg-toast-informational" id="lsg-toast-container-informational">
+            <img src="/core/info-icon.svg" class="lsg-icon-component info-icon" />
+            <span id="lsg-toast-message-informational-container">&nbsp;</span>
+            <span onclick="MFSToastMessage.toggleToastContainer()">
+                <svg class="lsg-icon-component cross"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/core/lsg-sprites.svg#cancel"></use>
+                </svg>
+            </span>
+        </div>
+    </div>
+
+    <!-- Please Wait hidden div -->
+    <div id="orion.please.wait.id" class="orionPleaseWait">
+        <div class="loading">
+            <img id="loadingImageSrc" src="/core/images/trellix-logo.png" height="24px"/>
+            <svg class="lsg-spinner" viewBox="0 0 69 69" version="1.1" width="27px" height="27px">
+                <g transform="translate(3 3)" stroke-width="6" fill="none" fill-rule="evenodd">
+                    <circle stroke="#E6E7E8" opacity=".404" cx="31.5" cy="31.5" r="31.5"></circle>
+                    <path d="M31.5 63c7.495 0 14.38-2.618 19.788-6.99C58.432 50.237 63 41.402 63 31.5c0-6.887-2.21-13.258-5.96-18.442C51.317 5.147 42.01 0 31.5 0 14.103 0 0 14.103 0 31.5" stroke="#00AEEF"></path>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Modal dialog div -->
+    <div id="orion.dialog.box.id" class="orionDialogBox">
+        
+        
+
+
+
+
+    
+    
+
+
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/titlebarlib.js"></script>
+                
+            
+        
+    
+
+<div id="orion.dialog.box.title.id" class="layout_box_24_ orionTitleBar">
+    <div id="orion.dialog.box.title.id_label" class="orionTitleBarText" title="">
+        
+    </div>
+    
+        <div id="orion.dialog.box.title.id_content" class="orionTitleBarContent">
+            
+        
+        </div>
+    
+</div>
+        <div class="orionDialogBoxContent" id="orion.dialog.box.content.div">
+            <table width="100%" border="0px" cellpadding="0" cellspacing="0">
+                <tr>
+                    <td id="orion.dialog.box.text.id" style="padding: 26px;">
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" id="orion.dialog.box.loading.id" class="orionDialogBoxLoadingText">
+                    Loading...
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        
+
+
+
+
+
+    
+
+
+     
+
+
+
+<div id="" class="layout_box_32_ OrionFooterBar"  style="background: var(--mfs-second-bg);">
+    <div class="OrionFooterBarContainer" id="_content">
+        
+            
+            
+            
+            
+            
+
+
+
+
+
+
+
+
+    
+    
+        
+        
+        
+        
+            
+                
+                
+                
+                
+                
+                    <script type="text/javascript" src="/core/components/input/buttonlib.js"></script>
+                
+            
+        
+    
+
+
+    
+    
+        
+    
+
+
+
+
+<input type="button" id="orion.dialog.box.ok"
+       value="OK"
+       title="OK"
+       onclick="OrionCore.clickDialogBoxOk(); return true;"
+       class="orionButtonEnabled" 
+        />
+            
+
+
+
+
+
+
+
+
+
+    
+    
+        
+    
+
+
+
+
+<input type="button" id="orion.dialog.box.yes"
+       value="Yes"
+       title="Yes"
+       onclick="OrionCore.clickDialogBoxYes(); return true;"
+       class="orionButtonEnabled" 
+        />
+            
+
+
+
+
+
+
+
+
+
+    
+    
+        
+    
+
+
+
+
+<input type="button" id="orion.dialog.box.no"
+       value="No"
+       title="No"
+       onclick="OrionCore.clickDialogBoxNo(); return true;"
+       class="orionButtonEnabled" 
+        />
+            
+
+
+
+
+
+
+
+
+
+    
+    
+        
+    
+
+
+
+
+<input type="button" id="orion.dialog.box.cancel"
+       value="Cancel"
+       title="Cancel"
+       onclick="OrionCore.clickDialogBoxCancel(); return true;"
+       class="orionButtonEnabled" 
+        />
+        
+    </div>
+</div>
+
+    </div>
+    <!-- 2nd Dialog box -->
+    <div id="orion.dialog.box2.id" class="orionDialogBox" style="z-index:5995">
+        
+        
+
+
+
+
+    
+    
+
+
+
+
+
+
+
+
+<div id="orion.dialog.box2.title.id" class="layout_box_24_ orionTitleBar">
+    <div id="orion.dialog.box2.title.id_label" class="orionTitleBarText" title="">
+        
+    </div>
+    
+        <div id="orion.dialog.box2.title.id_content" class="orionTitleBarContent">
+            
+        
+        </div>
+    
+</div>
+        <div style="height: 244px; overflow: auto; width: 100%;" id="orion.dialog.box2.content.div">
+            <table width="100%" border="0px" cellpadding="0" cellspacing="0">
+                <tr>
+                    <td id="orion.dialog.box2.text.id" style="padding: 12px;">
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" id="orion.dialog.box2.loading.id" class="orionDialogBoxLoadingText">
+                    Loading...
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        
+
+
+
+
+
+    
+
+
+     
+
+
+
+<div id="" class="layout_box_32_ OrionFooterBar"  style="background: var(--mfs-second-bg);">
+    <div class="OrionFooterBarContainer" id="_content">
+        
+            
+            
+            
+
+
+
+
+
+
+
+
+
+    
+    
+        
+    
+
+
+
+
+<input type="button" id="orion.dialog.box2.ok"
+       value="OK"
+       title="OK"
+       onclick="OrionCore.clickDialogBox2Ok(); return true;"
+       class="orionButtonEnabled" 
+        />
+            
+
+
+
+
+
+
+
+
+
+    
+    
+        
+    
+
+
+
+
+<input type="button" id="orion.dialog.box2.cancel"
+       value="Cancel"
+       title="Cancel"
+       onclick="OrionCore.clickDialogBox2Cancel(); return true;"
+       class="orionButtonEnabled" 
+        />
+        
+    </div>
+</div>
+
+    </div>
+
+    <!-- semi-transparent layer to dim the content area and intercept mouse clicks -->
+    <div id="orion.content.disable" class="orionDialogBoxShadow">
+        &nbsp;
+    </div>
+
+    
+<div class="agentPackageDownloadPage">
+    <table class="agentPackageDownloadPageContainer">
+        <tr>
+            <td align="center" valign="center">
+                <table class="agentPackageDownloadPageBox" align="center" cellpadding="0" cellspacing="0" border="0" style="min-width: 440px;">
+                    <tr>
+                        <td style="background-image: url(/EPOCore/images/trellix-agent-logo.png);
+                            background-color: white; height: 50px; border: 0px;"
+                            align="left">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td valign="center" style="background: var(--background-overlay);padding: 10px;">
+                        
+                            
+                            
+                                
+                                    
+                                        <script type="text/javascript">
+                                            $j(function() {
+                                                $j(window).bind('load', function() {
+                                                    $j("#downloadFile").delay(5000).append('<iframe width="0" height="0" frameborder="0" src="/ComputerMgmt/agentPackageDownload/TrellixSmartInstall.download?token=b6f8844d108c89f282b8ab6325742d5e09bc4f80"></iframe>');
+                                                });
+                                            });
+
+                                            function installRedirect() {
+                                                window.location.replace("/ComputerMgmt/agentPackageDownload/TrellixSmartInstall.download?token=b6f8844d108c89f282b8ab6325742d5e09bc4f80");
+                                            }
+                                        </script>
+                                        <table cellpadding="5" width="414">
+                                            <tr>
+                                                <td align="left">
+                                                    <span style="font-weight: bold;">
+                                                        <!--To install Trellix protection-->
+                                                        To install Trellix protection
+                                                    </span>
+                                                    <br>
+                                                    <dd>1. Click Install to begin the installation.</dd>
+                                                    <dd>2. If prompted, click Run.</dd>
+                                                    <dd>3. If prompted for permission to continue, click Continue.</dd>
+                                                    <br><br>
+                                                    <span style="font-weight: bold;">
+                                                        If your download doesn't start automatically, click Install. You can close this browser tab once the installation has started.
+                                                    </span>
+
+                                                    <br><br>
+                                                    <span id="installButton">
+                                                        <input style="float: left;" id="myInstallBtn" tabindex="0" onclick="installRedirect();" value="Install" type="button">
+                                                    </span>
+                                                    <br/><br/>
+                                                    <span id="rebuildingMsg">
+                                                        
+                                                    </span>
+
+
+                                                    <div id="downloadFile"></div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    
+                                    
+                                
+                            
+                        
+                        </td>
+                    </tr>
+                    <tr style="background: #eee; height: 32px;">
+                        <td align="left" style="padding-left: 5px;">
+                            <span id="login.copyright.text" style="color: #999;">
+                                   Copyright &copy; 2025 Musarubra US LLC
+All Rights Reserved.
+                            </span>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</div>
+
+
+    
+    
+        <!-- Using form provided by end user -->
+    
+    
+	
+
+
+
+<script type="text/javascript">
+
+var _pageLoadHandler = function()
+{
+onPageLoad();
+}
+OrionCore.addLoadHandler( _pageLoadHandler );
+</script>
+
+</body>
+
+
+</html>
